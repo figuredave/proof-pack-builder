@@ -5,6 +5,13 @@
 
 Part of The Jacket — a wearable AI system for Muse.
 
+**The family — one system, every piece on its own page:**
+
+- [The Jacket](https://github.com/figuredave/the-jacket-muse) — the whole system these pieces came from
+- [Grid Judge](https://github.com/figuredave/grid-judge) — see the exact thumbnail tile phones serve, pass or fail, before you post
+- [Never-Twice Bank](https://github.com/figuredave/never-twice-bank) — a content bank that refuses duplicates by record — nothing the same twice
+- [Profile Doctor](https://github.com/figuredave/profile-doctor) — reads your public profile pages with cold eyes and flags what a stranger can't see
+
 ## The law it comes from
 
 A claim by itself is just words. Nobody has to believe your word — and
