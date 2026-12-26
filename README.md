@@ -1,5 +1,7 @@
 # PROOF PACK BUILDER — Photograph the Page, Then Make the Claim
 
+*Technical name: Provenance-stamped evidence capture (web archiving).*
+
 ![Proof Pack Builder](proof-pack-builder.png)
 
 
