@@ -111,7 +111,11 @@ def main(argv):
     urls = []
     i = 0
     while i < len(args):
-        if args[i] == "--out" and i + 1 < len(args):
+        if args[i] == "--out" and i + 1 >= len(args):
+            print("usage: proofpack.py <url> [<url> ...] --out <dir>",
+                  file=sys.stderr)
+            return 1
+        if args[i] == "--out":
             out_dir = Path(args[i + 1])
             i += 2
         elif args[i].startswith("--out="):
@@ -124,7 +128,12 @@ def main(argv):
         print("usage: proofpack.py <url> [<url> ...] --out <dir>", file=sys.stderr)
         return 1
     out_dir = out_dir or Path("proof-pack")
-    out_dir.mkdir(parents=True, exist_ok=True)
+    try:
+        out_dir.mkdir(parents=True, exist_ok=True)
+    except OSError as e:
+        print(f"FAIL: the output folder {out_dir} could not be created "
+              f"or used ({e})", file=sys.stderr)
+        return 1
 
     try:
         from playwright.sync_api import sync_playwright
